@@ -18,3 +18,5 @@ Da li postoji mogućnost promocije određenih poslodavaca tako da njihov oglas d
 
 Da li se može napraviti oglas za trazenje određenog posla ili iskljucivo se traznja poslova vrsi listanjem ponudjenih poslova?
 
+Da li trebaju poslodavci navesti rok prijave za posao?
+
